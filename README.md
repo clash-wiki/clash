@@ -3,12 +3,12 @@
 <img width="150" height="150" alt="Clash" src="https://github.com/user-attachments/assets/0415cf86-7eae-49e7-a9f5-af85116967c0" />
 
   </a>
-  <h1>Clash 中文 Wiki 索引 (2026年11月更新)</h1>
+  <h1>Clash 中文 Wiki 索引 (2026年12月更新)</h1>
   <p>
     <b>词条、平台笔记与 Releases 读法；不镜像安装包</b>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Update-2026.11-brightgreen.svg" alt="Update">
+    <img src="https://img.shields.io/badge/Update-2026.12-brightgreen.svg" alt="Update">
     <img src="https://img.shields.io/badge/Platform-Win%20%7C%20Mac%20%7C%20iOS%20%7C%20Android%20%7C%20Linux-blue.svg" alt="Platform">
     <img src="https://img.shields.io/badge/Ecosystem-Clash%20%7C%20Mihomo%20%7C%20Sing--box%20%7C%20Xray-orange.svg" alt="Ecosystem">
   </p>
@@ -185,4 +185,4 @@ A：本索引以桌面 / 移动 GUI 为主。软路由请查对应固件插件�
 
 ---
 
-<sub>Clash 中文 Wiki 索引 · Wiki 索引 · 2026年11月更新 · 不镜像安装包</sub>
+<sub>Clash 中文 Wiki 索引 · Wiki 索引 · 2026年12月更新 · 不镜像安装包</sub>
